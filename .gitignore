@@ -3,3 +3,7 @@
 *.wdb
 *.Xil/
 .Xil/
+
+# Vivado 缓存与仿真编译产物（可由工程/脚本重建）
+*.cache/
+*.sim/

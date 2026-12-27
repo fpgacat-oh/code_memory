@@ -1,0 +1,66 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sat Dec 26 23:52:22 2026
+# Process ID: 17800
+# Current directory: D:/class/code_memory/DDR
+# Command line: vivado.exe -mode batch -notrace -source _bank_query.tcl
+# Log file: D:/class/code_memory/DDR/vivado.log
+# Journal file: D:/class/code_memory/DDR\vivado.jou
+#-----------------------------------------------------------
+source _bank_query.tcl -notrace
+BALL BANK IOSTANDARD_CAPABLE PIN_FUNC
+A1  <not found>
+A2  <not found>
+B1  <not found>
+B2  <not found>
+C2  <not found>
+D1  <not found>
+D2  <not found>
+E1  <not found>
+E2  <not found>
+F1  <not found>
+F3  <not found>
+G1  <not found>
+G2  <not found>
+G3  <not found>
+H2  <not found>
+H3  <not found>
+H5  <not found>
+J1  <not found>
+J2  <not found>
+J4  <not found>
+K1  <not found>
+K2  <not found>
+K3  <not found>
+K4  <not found>
+L1  <not found>
+L3  <not found>
+M1  <not found>
+T3  <not found>
+T4  <not found>
+T5  <not found>
+T6  <not found>
+U1  <not found>
+U2  <not found>
+U3  <not found>
+U5  <not found>
+U6  <not found>
+V2  <not found>
+V5  <not found>
+W1  <not found>
+W2  <not found>
+W5  <not found>
+W6  <not found>
+Y1  <not found>
+Y2  <not found>
+Y6  <not found>
+AA6  <not found>
+R2  <not found>
+R3  <not found>
+R6  <not found>
+
+=== 每个 bank 的引脚总数 ===
+ERROR: [Common 17-53] User Exception: No open design. Please open an elaborated, synthesized or implemented design before executing this command.
+INFO: [Common 17-206] Exiting Vivado at Sat Dec 26 23:52:27 2026...

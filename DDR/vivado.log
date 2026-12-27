@@ -1,0 +1,28 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 27 00:01:59 2026
+# Process ID: 15680
+# Current directory: D:/class/code_memory/DDR
+# Command line: vivado.exe -mode batch -notrace -source _verify2_ctrl.tcl
+# Log file: D:/class/code_memory/DDR/vivado.log
+# Journal file: D:/class/code_memory/DDR\vivado.jou
+#-----------------------------------------------------------
+source _verify2_ctrl.tcl -notrace
+=== CTRL PRJ: D:/class/code_memory/DDR/_ctrl_src_lvcmos12.prj  exists=1
+=== CTRL prj reset_n line:
+                <Pin VCCAUX_IO="HIGH" IOSTANDARD="LVCMOS12" PADName="E2" SLEW="" name="ddr3_reset_n" IN_TERM="" />
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'E:/xilinx/vivado2020/Vivado/2020.2/data/ip'.
+INFO: [IP_Flow 19-3484] Absolute path of file 'd:/class/code_memory/DDR/_ctrl_src_lvcmos12.prj' provided. It will be converted relative to IP Instance files '../../../_ctrl_src_lvcmos12.prj'
+---- generate_target (CONTROL: LVCMOS12 input) ----
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'mig_7series_0'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'mig_7series_0'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'mig_7series_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'mig_7series_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'mig_7series_0'...
+generate_target: Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 1123.445 ; gain = 0.000
+=== DONE ===
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 27 00:02:26 2026...

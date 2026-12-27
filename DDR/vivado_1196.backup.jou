@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sat Dec 26 23:53:42 2026
+# Process ID: 1196
+# Current directory: D:/class/code_memory/DDR
+# Command line: vivado.exe -mode batch -notrace -source _bank_query3.tcl
+# Log file: D:/class/code_memory/DDR/vivado.log
+# Journal file: D:/class/code_memory/DDR\vivado.jou
+#-----------------------------------------------------------
+source _bank_query3.tcl -notrace

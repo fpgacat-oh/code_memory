@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Product Version: Vivado v2020.2 (64-bit)                     -->
+<!--                                                              -->
+<!-- Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.        -->
+
+<hwsession version="1" minor="2">
+  <device name="xc7a35t_0" gui_info="dashboard1=hw_ila_1[xc7a35t_0/hw_ila_1/Settings=ILA_SETTINGS_1;xc7a35t_0/hw_ila_1/Status=ILA_STATUS_1;xc7a35t_0/hw_ila_1/Trigger Setup=ILA_TRIGGER_1;xc7a35t_0/hw_ila_1/Waveform=ILA_WAVE_1;xc7a35t_0/hw_ila_1/Capture Setup=ILA_CAPTURE_1;]"/>
+  <ObjectList object_type="hw_device" gui_info="">
+    <Object name="xc7a35t_0" gui_info="">
+      <Properties Property="FULL_PROBES.FILE" value="$_project_name_.runs/impl_1/axi_top.ltx"/>
+      <Properties Property="PROBES.FILE" value="$_project_name_.runs/impl_1/axi_top.ltx"/>
+      <Properties Property="PROGRAM.HW_BITSTREAM" value="$_project_name_.runs/impl_1/axi_top.bit"/>
+      <Properties Property="SLR.COUNT" value="1"/>
+    </Object>
+  </ObjectList>
+  <ObjectList object_type="hw_ila" gui_info="">
+    <Object name="" gui_info="">
+      <Properties Property="CONTROL.TRIGGER_CONDITION" value="AND"/>
+      <Properties Property="CORE_REFRESH_RATE_MS" value="500"/>
+    </Object>
+    <Object name="u_ila" gui_info="">
+      <Properties Property="CONTROL.TRIGGER_CONDITION" value="AND"/>
+      <Properties Property="CORE_REFRESH_RATE_MS" value="500"/>
+    </Object>
+  </ObjectList>
+  <probeset name="hw project" active="false">
+    <probe type="ila" busType="bus" source="netlist" spec="ILA_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="CAPTURE_COMPARE_VALUE" value="eq96&apos;hXXXX_XXXX_XXXX_XXXX_XXXX_XXXX"/>
+        <Option Id="COMPARE_VALUE.0" value="eq96&apos;hXXXX_XXXX_XXXX_XXXX_XXXX_XXXX"/>
+        <Option Id="DISPLAY_AS_ENUM" value="1"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_RADIX" value="HEX"/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_ILA" value="hw_ila_1"/>
+        <Option Id="LINK_TO_WAVEFORM" value="1"/>
+        <Option Id="MAP" value="probe0[95:0]"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+        <Option Id="TRIGGER_COMPARE_VALUE" value="eq96&apos;hXXXX_XXXX_XXXX_XXXX_XXXX_XXXX"/>
+        <Option Id="WAVEFORM_STYLE" value="Digital"/>
+      </probeOptions>
+      <nets>
+        <net name="dbg_bus[95]"/>
+        <net name="dbg_bus[94]"/>
+        <net name="dbg_bus[93]"/>
+        <net name="dbg_bus[92]"/>
+        <net name="dbg_bus[91]"/>
+        <net name="dbg_bus[90]"/>
+        <net name="dbg_bus[89]"/>
+        <net name="dbg_bus[88]"/>
+        <net name="dbg_bus[87]"/>
+        <net name="dbg_bus[86]"/>
+        <net name="dbg_bus[85]"/>
+        <net name="dbg_bus[84]"/>
+        <net name="dbg_bus[83]"/>
+        <net name="dbg_bus[82]"/>
+        <net name="dbg_bus[81]"/>
+        <net name="dbg_bus[80]"/>
+        <net name="dbg_bus[79]"/>
+        <net name="dbg_bus[78]"/>
+        <net name="dbg_bus[77]"/>
+        <net name="dbg_bus[76]"/>
+        <net name="dbg_bus[75]"/>
+        <net name="dbg_bus[74]"/>
+        <net name="dbg_bus[73]"/>
+        <net name="dbg_bus[72]"/>
+        <net name="dbg_bus[71]"/>
+        <net name="dbg_bus[70]"/>
+        <net name="dbg_bus[69]"/>
+        <net name="dbg_bus[68]"/>
+        <net name="dbg_bus[67]"/>
+        <net name="dbg_bus[66]"/>
+        <net name="dbg_bus[65]"/>
+        <net name="dbg_bus[64]"/>
+        <net name="dbg_bus[63]"/>
+        <net name="dbg_bus[62]"/>
+        <net name="dbg_bus[61]"/>
+        <net name="dbg_bus[60]"/>
+        <net name="dbg_bus[59]"/>
+        <net name="dbg_bus[58]"/>
+        <net name="dbg_bus[57]"/>
+        <net name="dbg_bus[56]"/>
+        <net name="dbg_bus[55]"/>
+        <net name="dbg_bus[54]"/>
+        <net name="dbg_bus[53]"/>
+        <net name="dbg_bus[52]"/>
+        <net name="dbg_bus[51]"/>
+        <net name="dbg_bus[50]"/>
+        <net name="dbg_bus[49]"/>
+        <net name="dbg_bus[48]"/>
+        <net name="dbg_bus[47]"/>
+        <net name="dbg_bus[46]"/>
+        <net name="dbg_bus[45]"/>
+        <net name="dbg_bus[44]"/>
+        <net name="dbg_bus[43]"/>
+        <net name="dbg_bus[42]"/>
+        <net name="dbg_bus[41]"/>
+        <net name="dbg_bus[40]"/>
+        <net name="dbg_bus[39]"/>
+        <net name="dbg_bus[38]"/>
+        <net name="dbg_bus[37]"/>
+        <net name="dbg_bus[36]"/>
+        <net name="dbg_bus[35]"/>
+        <net name="dbg_bus[34]"/>
+        <net name="dbg_bus[33]"/>
+        <net name="dbg_bus[32]"/>
+        <net name="dbg_bus[31]"/>
+        <net name="dbg_bus[30]"/>
+        <net name="dbg_bus[29]"/>
+        <net name="dbg_bus[28]"/>
+        <net name="dbg_bus[27]"/>
+        <net name="dbg_bus[26]"/>
+        <net name="dbg_bus[25]"/>
+        <net name="dbg_bus[24]"/>
+        <net name="dbg_bus[23]"/>
+        <net name="dbg_bus[22]"/>
+        <net name="dbg_bus[21]"/>
+        <net name="dbg_bus[20]"/>
+        <net name="dbg_bus[19]"/>
+        <net name="dbg_bus[18]"/>
+        <net name="dbg_bus[17]"/>
+        <net name="dbg_bus[16]"/>
+        <net name="dbg_bus[15]"/>
+        <net name="dbg_bus[14]"/>
+        <net name="dbg_bus[13]"/>
+        <net name="dbg_bus[12]"/>
+        <net name="dbg_bus[11]"/>
+        <net name="dbg_bus[10]"/>
+        <net name="dbg_bus[9]"/>
+        <net name="dbg_bus[8]"/>
+        <net name="dbg_bus[7]"/>
+        <net name="dbg_bus[6]"/>
+        <net name="dbg_bus[5]"/>
+        <net name="dbg_bus[4]"/>
+        <net name="dbg_bus[3]"/>
+        <net name="dbg_bus[2]"/>
+        <net name="dbg_bus[1]"/>
+        <net name="dbg_bus[0]"/>
+      </nets>
+    </probe>
+  </probeset>
+</hwsession>

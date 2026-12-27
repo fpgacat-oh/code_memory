@@ -1,0 +1,2 @@
+ila_mig.v,verilog,xil_defaultlib,../../../../ddr.gen/sources_1/ip/ila_mig/sim/ila_mig.v,incdir="../../../../ddr.gen/sources_1/ip/ila_mig/hdl/verilog"
+glbl.v,Verilog,xil_defaultlib,glbl.v

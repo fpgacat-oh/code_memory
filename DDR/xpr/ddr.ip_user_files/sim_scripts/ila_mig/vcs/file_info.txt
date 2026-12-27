@@ -1,0 +1,5 @@
+xpm_cdc.sv,systemverilog,xpm,E:/xilinx/vivado2020/Vivado/2020.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv,incdir="../../../../ddr.gen/sources_1/ip/ila_mig/hdl/verilog"
+xpm_memory.sv,systemverilog,xpm,E:/xilinx/vivado2020/Vivado/2020.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv,incdir="../../../../ddr.gen/sources_1/ip/ila_mig/hdl/verilog"
+xpm_VCOMP.vhd,vhdl,xpm,E:/xilinx/vivado2020/Vivado/2020.2/data/ip/xpm/xpm_VCOMP.vhd,incdir="../../../../ddr.gen/sources_1/ip/ila_mig/hdl/verilog"
+ila_mig.v,verilog,xil_defaultlib,../../../../ddr.gen/sources_1/ip/ila_mig/sim/ila_mig.v,incdir="../../../../ddr.gen/sources_1/ip/ila_mig/hdl/verilog"
+glbl.v,Verilog,xil_defaultlib,glbl.v

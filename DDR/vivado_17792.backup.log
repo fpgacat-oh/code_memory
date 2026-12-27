@@ -1,0 +1,169 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sat Dec 26 23:52:42 2026
+# Process ID: 17792
+# Current directory: D:/class/code_memory/DDR
+# Command line: vivado.exe -mode batch -notrace -source _bank_query2.tcl
+# Log file: D:/class/code_memory/DDR/vivado.log
+# Journal file: D:/class/code_memory/DDR\vivado.jou
+#-----------------------------------------------------------
+source _bank_query2.tcl -notrace
+---- link_design -part ----
+Command: link_design -part xc7a35tfgg484-2
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7a35tfgg484-2
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1122.703 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1122.703 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+4 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 1122.703 ; gain = 0.000
+---- total package pins: 484 ----
+BALL BANK IOSTANDARD_CAPABLE CONFIG
+A1   35    1        IO_L1N_T0_AD4N_35
+A2         0        GND
+B1   35    1        IO_L1P_T0_AD4P_35
+B2   35    1        IO_L2N_T0_AD12N_35
+C1   35    0        VCCO_35
+C2   35    1        IO_L2P_T0_AD12P_35
+D1   35    1        IO_L3N_T0_DQS_AD5N_35
+D2   35    1        IO_L4N_T0_35
+E1   35    1        IO_L3P_T0_DQS_AD5P_35
+E2   35    1        IO_L4P_T0_35
+F1   35    1        IO_L5N_T0_AD13N_35
+F2   35    0        VCCO_35
+F3   35    1        IO_L6P_T0_35
+G1   35    1        IO_L5P_T0_AD13P_35
+G2   35    1        IO_L8N_T1_AD14N_35
+G3   35    1        IO_L11N_T1_SRCC_35
+H1         0        GND
+H2   35    1        IO_L8P_T1_AD14P_35
+H3   35    1        IO_L11P_T1_SRCC_35
+H4   35    1        IO_L12P_T1_MRCC_35
+H5   35    1        IO_L10N_T1_AD15N_35
+H6   35    0        VCCO_35
+J1   35    1        IO_L7N_T1_AD6N_35
+J2   35    1        IO_L9N_T1_DQS_AD7N_35
+J3   35    0        VCCO_35
+J4   35    1        IO_L13N_T2_MRCC_35
+K1   35    1        IO_L7P_T1_AD6P_35
+K2   35    1        IO_L9P_T1_DQS_AD7P_35
+K3   35    1        IO_L14N_T2_SRCC_35
+K4   35    1        IO_L13P_T2_MRCC_35
+K5         0        GND
+L1   35    1        IO_L15N_T2_DQS_35
+L2         0        GND
+L3   35    1        IO_L14P_T2_SRCC_35
+L4   35    1        IO_L18N_T2_35
+L5   35    1        IO_L18P_T2_35
+M1   35    1        IO_L15P_T2_DQS_35
+M2   35    1        IO_L16N_T2_35
+R1   35    1        IO_L20P_T3_35
+R2   34    1        IO_L3N_T0_DQS_34
+R3   34    1        IO_L3P_T0_DQS_34
+R6   34    1        IO_L17P_T2_34
+T1   34    1        IO_L1P_T0_34
+T2   34    0        VCCO_34
+T3   34    1        IO_0_34
+T4   34    1        IO_L13N_T2_MRCC_34
+T5   34    1        IO_L14P_T2_SRCC_34
+T6   34    1        IO_L17N_T2_34
+U1   34    1        IO_L1N_T0_34
+U2   34    1        IO_L2P_T0_34
+U3   34    1        IO_L6P_T0_34
+U4         0        GND
+U5   34    1        IO_L14N_T2_SRCC_34
+U6   34    1        IO_L16P_T2_34
+V1         0        GND
+V2   34    1        IO_L2N_T0_34
+V3   34    1        IO_L6N_T0_VREF_34
+V4   34    1        IO_L12P_T1_MRCC_34
+V5   34    1        IO_L16N_T2_34
+V6   34    0        VCCO_34
+W1   34    1        IO_L5P_T0_34
+W2   34    1        IO_L4P_T0_34
+W3   34    0        VCCO_34
+W4   34    1        IO_L12N_T1_MRCC_34
+W5   34    1        IO_L15N_T2_DQS_34
+W6   34    1        IO_L15P_T2_DQS_34
+Y1   34    1        IO_L5N_T0_34
+Y2   34    1        IO_L4N_T0_34
+Y3   34    1        IO_L9P_T1_DQS_34
+Y4   34    1        IO_L11P_T1_SRCC_34
+Y5         0        GND
+Y6   34    1        IO_L18P_T2_34
+AA1  34    1        IO_L7P_T1_34
+AA2        0        GND
+AA3  34    1        IO_L9N_T1_DQS_34
+AA4  34    1        IO_L11N_T1_SRCC_34
+AA5  34    1        IO_L10P_T1_34
+AA6  34    1        IO_L18N_T2_34
+AA7  34    0        VCCO_34
+AA8  34    1        IO_L22P_T3_34
+AB1  34    1        IO_L7N_T1_34
+AB2  34    1        IO_L8N_T1_34
+AB3  34    1        IO_L8P_T1_34
+AB4  34    0        VCCO_34
+AB5  34    1        IO_L10N_T1_34
+AB6  34    1        IO_L20N_T3_34
+AB7  34    1        IO_L20P_T3_34
+AB8  34    1        IO_L22N_T3_34
+
+=== D:classcode_memoryDDR 工程实际用到的焊�? bank 归属 ===
+  C2   -> Bank 35
+  K2   -> Bank 35
+  B2   -> Bank 35
+  G2   -> Bank 35
+  M1   -> Bank 35
+  F3   -> Bank 35
+  K3   -> Bank 35
+  D2   -> Bank 35
+  L1   -> Bank 35
+  B1   -> Bank 35
+  H5   -> Bank 35
+  J4   -> Bank 35
+  K1   -> Bank 35
+  A1   -> Bank 35
+  H2   -> Bank 35
+  L3   -> Bank 35
+  D1   -> Bank 35
+  G1   -> Bank 35
+  F1   -> Bank 35
+  E1   -> Bank 35
+  J1   -> Bank 35
+  K4   -> Bank 35
+  J2   -> Bank 35
+  H3   -> Bank 35
+  G3   -> Bank 35
+  Y1   -> Bank 34
+  U5   -> Bank 34
+  U3   -> Bank 34
+  W1   -> Bank 34
+  T1   -> Bank 34
+  Y2   -> Bank 34
+  U2   -> Bank 34
+  W2   -> Bank 34
+  U1   -> Bank 34
+  V2   -> Bank 34
+  V5   -> Bank 34
+  T5   -> Bank 34
+  AA6  -> Bank 34
+  T4   -> Bank 34
+  U6   -> Bank 34
+  R6   -> Bank 34
+  Y6   -> Bank 34
+  T6   -> Bank 34
+  R3   -> Bank 34
+  R2   -> Bank 34
+  W6   -> Bank 34
+  W5   -> Bank 34
+  E2   -> Bank 35
+=== DONE ===
+INFO: [Common 17-206] Exiting Vivado at Sat Dec 26 23:52:53 2026...

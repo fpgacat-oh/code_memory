@@ -1,0 +1,71 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sat Dec 26 23:53:42 2026
+# Process ID: 1196
+# Current directory: D:/class/code_memory/DDR
+# Command line: vivado.exe -mode batch -notrace -source _bank_query3.tcl
+# Log file: D:/class/code_memory/DDR/vivado.log
+# Journal file: D:/class/code_memory/DDR\vivado.jou
+#-----------------------------------------------------------
+source _bank_query3.tcl -notrace
+Command: link_design -part xc7a35tfgg484-2
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7a35tfgg484-2
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1123.352 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1123.352 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+4 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1123.352 ; gain = 0.000
+########## 1. XC7A35T-FGG484 全部 BANK 清单 ##########
+  Bank 0   :  23 pins
+  Bank 13  :   5 pins
+  Bank 14  :  56 pins
+  Bank 15  :  56 pins
+  Bank 16  :  56 pins
+  Bank 34  :  56 pins
+  Bank 35  :  56 pins
+  Bank 216 :  21 pins
+
+  >>> Bank 32 存在? NO
+  >>> Bank 33 存在? NO
+
+########## 2. 代表焊球的真�? PIN_FUNC（看后缀 bank 号）##########
+  ball C2    Bank 35   PIN_FUNC = IO_L2P_T0_AD12P_35
+  ball K2    Bank 35   PIN_FUNC = IO_L9P_T1_DQS_AD7P_35
+  ball B2    Bank 35   PIN_FUNC = IO_L2N_T0_AD12N_35
+  ball H2    Bank 35   PIN_FUNC = IO_L8P_T1_AD14P_35
+  ball A1    Bank 35   PIN_FUNC = IO_L1N_T0_AD4N_35
+  ball J1    Bank 35   PIN_FUNC = IO_L7N_T1_AD6N_35
+  ball G1    Bank 35   PIN_FUNC = IO_L5P_T0_AD13P_35
+  ball H3    Bank 35   PIN_FUNC = IO_L11P_T1_SRCC_35
+  ball G3    Bank 35   PIN_FUNC = IO_L11N_T1_SRCC_35
+  ball E2    Bank 35   PIN_FUNC = IO_L4P_T0_35
+  ball U3    Bank 34   PIN_FUNC = IO_L6P_T0_34
+  ball T1    Bank 34   PIN_FUNC = IO_L1P_T0_34
+  ball Y2    Bank 34   PIN_FUNC = IO_L4N_T0_34
+  ball W1    Bank 34   PIN_FUNC = IO_L5P_T0_34
+  ball R3    Bank 34   PIN_FUNC = IO_L3P_T0_DQS_34
+  ball R2    Bank 34   PIN_FUNC = IO_L3N_T0_DQS_34
+  ball W6    Bank 34   PIN_FUNC = IO_L15P_T2_DQS_34
+  ball W5    Bank 34   PIN_FUNC = IO_L15N_T2_DQS_34
+  ball Y1    Bank 34   PIN_FUNC = IO_L5N_T0_34
+  ball U5    Bank 34   PIN_FUNC = IO_L14N_T2_SRCC_34
+  ball AA6   Bank 34   PIN_FUNC = IO_L18N_T2_34
+  ball T4    Bank 34   PIN_FUNC = IO_L13N_T2_MRCC_34
+
+########## 3. 原理图右侧�?�号声称的引脚（IO_*_33_*）在器件�?�?否存圡� ##########
+  原理图右侧列: IO_R0_33 / IO_R1P_33_T0 / IO_R1N_33_T0 / IO_R2P_33_T0 ...
+  器件�? PIN_FUNC �? _33 的焊球数 = 0
+  器件�? PIN_FUNC �? _32 的焊球数 = 0
+  器件�? PIN_FUNC �? _35 的焊球数 = 56
+  器件�? PIN_FUNC �? _34 的焊球数 = 56
+=== DONE ===
+INFO: [Common 17-206] Exiting Vivado at Sat Dec 26 23:53:53 2026...

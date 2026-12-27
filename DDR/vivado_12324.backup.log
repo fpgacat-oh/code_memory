@@ -1,0 +1,65 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sat Dec 26 23:54:15 2026
+# Process ID: 12324
+# Current directory: D:/class/code_memory/DDR
+# Command line: vivado.exe -mode batch -notrace -source _bank_query4.tcl
+# Log file: D:/class/code_memory/DDR/vivado.log
+# Journal file: D:/class/code_memory/DDR\vivado.jou
+#-----------------------------------------------------------
+source _bank_query4.tcl -notrace
+Command: link_design -part xc7a35tfgg484-2
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7a35tfgg484-2
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1121.227 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1121.227 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+4 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1121.227 ; gain = 0.000
+########## 原理图左框标泡� VCCIO_32_1..6 的焊�? ##########
+  声称: AA7  AB4  R5  T2  V6  W3
+  AA7  Bank=34  PIN_FUNC=VCCO_34
+  AB4  Bank=34  PIN_FUNC=VCCO_34
+  R5   Bank=34  PIN_FUNC=VCCO_34
+  T2   Bank=34  PIN_FUNC=VCCO_34
+  V6   Bank=34  PIN_FUNC=VCCO_34
+  W3   Bank=34  PIN_FUNC=VCCO_34
+
+########## 原理图右框标泡� VCCIO_33_1..6 的焊�? ##########
+  声称: C1  F2  H3  J3  T4  M4
+  C1   Bank=35  PIN_FUNC=VCCO_35
+  F2   Bank=35  PIN_FUNC=VCCO_35
+  H3   Bank=35  PIN_FUNC=IO_L11P_T1_SRCC_35
+  J3   Bank=35  PIN_FUNC=VCCO_35
+  T4   Bank=34  PIN_FUNC=IO_L13N_T2_MRCC_34
+  M4   Bank=35  PIN_FUNC=VCCO_35
+
+########## 真实 VCCO 引脚在哪（Bank 34/35 �? VCCO�?##########
+  --- Bank 34 �? VCCO 候�? ---
+    AA7   VCCO_34
+    AB4   VCCO_34
+    R5    VCCO_34
+    T2    VCCO_34
+    V6    VCCO_34
+    W3    VCCO_34
+  --- Bank 35 �? VCCO 候�? ---
+    C1    VCCO_35
+    F2    VCCO_35
+    H6    VCCO_35
+    J3    VCCO_35
+    M4    VCCO_35
+    N1    VCCO_35
+
+########## 用户工程�?使用�? Bank34/35 焊球（�?�比范围�?##########
+  Bank 34 焊球总数 = 56
+  Bank 35 焊球总数 = 56
+=== DONE ===
+INFO: [Common 17-206] Exiting Vivado at Sat Dec 26 23:54:26 2026...

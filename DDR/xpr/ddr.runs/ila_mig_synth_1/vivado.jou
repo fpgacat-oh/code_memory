@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sat Dec 26 13:00:24 2026
+# Process ID: 18340
+# Current directory: D:/class/code_memory/DDR/xpr/ddr.runs/ila_mig_synth_1
+# Command line: vivado.exe -log ila_mig.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ila_mig.tcl
+# Log file: D:/class/code_memory/DDR/xpr/ddr.runs/ila_mig_synth_1/ila_mig.vds
+# Journal file: D:/class/code_memory/DDR/xpr/ddr.runs/ila_mig_synth_1\vivado.jou
+#-----------------------------------------------------------
+source ila_mig.tcl -notrace
