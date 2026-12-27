@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Nov 25 21:57:33 2026
+# Process ID: 18588
+# Current directory: D:/class/class_fifo/prj/fifo_top.runs/fifo_8x8_1024_synth_1
+# Command line: vivado.exe -log fifo_8x8_1024.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fifo_8x8_1024.tcl
+# Log file: D:/class/class_fifo/prj/fifo_top.runs/fifo_8x8_1024_synth_1/fifo_8x8_1024.vds
+# Journal file: D:/class/class_fifo/prj/fifo_top.runs/fifo_8x8_1024_synth_1\vivado.jou
+#-----------------------------------------------------------
+source fifo_8x8_1024.tcl -notrace

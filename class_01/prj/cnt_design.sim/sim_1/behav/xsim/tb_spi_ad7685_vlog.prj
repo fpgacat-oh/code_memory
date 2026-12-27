@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  --include "../../../../cnt_design.gen/sources_1/ip/clk_wiz_0" \
+"../../../../../../class_uartloop/sim_code/ad7685_chip.sv" \
+"../../../../../../class_uartloop/sim_code/spi_ad7685_top.sv" \
+"../../../../../../class_uartloop/sim_code/spi_master_ad7685.sv" \
+"../../../../../../class_uartloop/sim_code/tb_spi_ad7685.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

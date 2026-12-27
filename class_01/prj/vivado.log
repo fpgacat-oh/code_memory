@@ -1,0 +1,255 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Nov 22 11:51:30 2026
+# Process ID: 12980
+# Current directory: D:/class/class_01/prj
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent260 D:\class\class_01\prj\cnt_design.xpr
+# Log file: D:/class/class_01/prj/vivado.log
+# Journal file: D:/class/class_01/prj\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/class/class_01/prj/cnt_design.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'E:/xilinx/vivado2020/Vivado/2020.2/data/ip'.
+open_project: Time (s): cpu = 00:00:11 ; elapsed = 00:00:06 . Memory (MB): peak = 1119.363 ; gain = 0.000
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open D:/class/class_uartloop/sim_code/ad7685_chip.sv w ]
+add_files -fileset sim_1 D:/class/class_uartloop/sim_code/ad7685_chip.sv
+update_compile_order -fileset sim_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open D:/class/class_uartloop/sim_code/spi_master_ad7685.sv w ]
+add_files -fileset sim_1 D:/class/class_uartloop/sim_code/spi_master_ad7685.sv
+update_compile_order -fileset sim_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open D:/class/class_uartloop/sim_code/spi_ad7685_top.sv w ]
+add_files -fileset sim_1 D:/class/class_uartloop/sim_code/spi_ad7685_top.sv
+update_compile_order -fileset sim_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open D:/class/class_uartloop/sim_code/tb_spi_ad7685.sv w ]
+add_files -fileset sim_1 D:/class/class_uartloop/sim_code/tb_spi_ad7685.sv
+update_compile_order -fileset sim_1
+set_property top tb_spi_ad7685 [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/class/class_01/prj/cnt_design.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'E:/xilinx/vivado2020/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'D:/class/class_01/prj/cnt_design.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_spi_ad7685' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/class/class_01/prj/cnt_design.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj tb_spi_ad7685_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/class/class_uartloop/sim_code/ad7685_chip.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad7685_chip
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/class/class_uartloop/sim_code/spi_ad7685_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module spi_ad7685_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/class/class_uartloop/sim_code/spi_master_ad7685.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module spi_master_ad7685
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/class/class_uartloop/sim_code/tb_spi_ad7685.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_spi_ad7685
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/class/class_01/prj/cnt_design.sim/sim_1/behav/xsim'
+"xelab -wto 747fbbfabc79430e8edd7f7463cc9b31 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_spi_ad7685_behav xil_defaultlib.tb_spi_ad7685 xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: E:/xilinx/vivado2020/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto 747fbbfabc79430e8edd7f7463cc9b31 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_spi_ad7685_behav xil_defaultlib.tb_spi_ad7685 xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.spi_master_ad7685_default
+Compiling module xil_defaultlib.ad7685_chip_default
+Compiling module xil_defaultlib.spi_ad7685_top
+Compiling module xil_defaultlib.ad7685_chip(RAMP_STEP=1)
+Compiling module xil_defaultlib.spi_ad7685_top(RAMP_STEP=1)
+Compiling module xil_defaultlib.spi_master_ad7685(SCK_HZ=1562500...
+Compiling module xil_defaultlib.spi_ad7685_top(SCK_HZ=1562500)
+Compiling module xil_defaultlib.tb_spi_ad7685
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_spi_ad7685_behav
+
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source D:/class/class_01/prj/cnt_design.sim/sim_1/behav/xsim/xsim.dir/tb_spi_ad7685_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Sun Nov 22 11:58:40 2026...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:08 . Memory (MB): peak = 1119.363 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '8' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/class/class_01/prj/cnt_design.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_spi_ad7685_behav -key {Behavioral:sim_1:Functional:tb_spi_ad7685} -tclbatch {tb_spi_ad7685.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_spi_ad7685.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+
+=== T1  idle: SDO must be high-Z ===
+  [PASS] T1 idle sdo[1] is high-Z
+  [PASS] T1 idle busy[1] is low
+  [PASS] T1 idle cnv/sck are low
+  [PASS] T1 idle sdi (chip select) is deasserted
+
+=== T2  16 code patterns readback @ SCK 6.25 MHz ===
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_spi_ad7685_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:13 . Memory (MB): peak = 1119.363 ; gain = 0.000
+current_wave_config {Untitled 1}
+Untitled 1
+add_wave {{/tb_spi_ad7685/u_sine/u_spi/clk}} {{/tb_spi_ad7685/u_sine/u_spi/rst_n}} {{/tb_spi_ad7685/u_sine/u_spi/start}} {{/tb_spi_ad7685/u_sine/u_spi/sdo}} {{/tb_spi_ad7685/u_sine/u_spi/cnv}} {{/tb_spi_ad7685/u_sine/u_spi/sck}} {{/tb_spi_ad7685/u_sine/u_spi/sdi}} {{/tb_spi_ad7685/u_sine/u_spi/data_out}} {{/tb_spi_ad7685/u_sine/u_spi/data_valid}} {{/tb_spi_ad7685/u_sine/u_spi/busy}} {{/tb_spi_ad7685/u_sine/u_spi/state}} {{/tb_spi_ad7685/u_sine/u_spi/cnt}} {{/tb_spi_ad7685/u_sine/u_spi/bit_idx}} {{/tb_spi_ad7685/u_sine/u_spi/shreg}} {{/tb_spi_ad7685/u_sine/u_spi/CLK_HZ}} {{/tb_spi_ad7685/u_sine/u_spi/SCK_HZ}} {{/tb_spi_ad7685/u_sine/u_spi/CNV_PULSE_NS}} {{/tb_spi_ad7685/u_sine/u_spi/TCONV_NS}} {{/tb_spi_ad7685/u_sine/u_spi/TCONV_MARGIN_NS}} {{/tb_spi_ad7685/u_sine/u_spi/N_BIT}} {{/tb_spi_ad7685/u_sine/u_spi/CPUS}} {{/tb_spi_ad7685/u_sine/u_spi/HALF_RAW}} {{/tb_spi_ad7685/u_sine/u_spi/HALF_MIN}} {{/tb_spi_ad7685/u_sine/u_spi/HALF}} {{/tb_spi_ad7685/u_sine/u_spi/SAMPLE_AT}} {{/tb_spi_ad7685/u_sine/u_spi/CNV_CYC_RAW}} {{/tb_spi_ad7685/u_sine/u_spi/CNV_CYC}} {{/tb_spi_ad7685/u_sine/u_spi/CONV_TOT}} {{/tb_spi_ad7685/u_sine/u_spi/CONV_WAIT}} {{/tb_spi_ad7685/u_sine/u_spi/CS_SETUP}} {{/tb_spi_ad7685/u_sine/u_spi/CNT_MAX}} {{/tb_spi_ad7685/u_sine/u_spi/CW}} {{/tb_spi_ad7685/u_sine/u_spi/BW}} {{/tb_spi_ad7685/u_sine/u_spi/S_IDLE}} {{/tb_spi_ad7685/u_sine/u_spi/S_CNV}} {{/tb_spi_ad7685/u_sine/u_spi/S_CONV}} {{/tb_spi_ad7685/u_sine/u_spi/S_CS}} {{/tb_spi_ad7685/u_sine/u_spi/S_HI}} {{/tb_spi_ad7685/u_sine/u_spi/S_LO}} {{/tb_spi_ad7685/u_sine/u_spi/S_END}} 
+restart
+INFO: [Simtcl 6-17] Simulation restarted
+run all
+
+=== T1  idle: SDO must be high-Z ===
+  [PASS] T1 idle sdo[1] is high-Z
+  [PASS] T1 idle busy[1] is low
+  [PASS] T1 idle cnv/sck are low
+  [PASS] T1 idle sdi (chip select) is deasserted
+
+=== T2  16 code patterns readback @ SCK 6.25 MHz ===
+  [PASS] T2 code=0x0000 read=0x0000
+  [PASS] T2 code=0xffff read=0xffff
+  [PASS] T2 code=0x8001 read=0x8001
+  [PASS] T2 code=0x7ffe read=0x7ffe
+  [PASS] T2 code=0xaaaa read=0xaaaa
+  [PASS] T2 code=0x5555 read=0x5555
+  [PASS] T2 code=0x3c5a read=0x3c5a
+  [PASS] T2 code=0xa55a read=0xa55a
+  [PASS] T2 code=0x0001 read=0x0001
+  [PASS] T2 code=0x8000 read=0x8000
+  [PASS] T2 code=0x00ff read=0x00ff
+  [PASS] T2 code=0xff00 read=0xff00
+  [PASS] T2 code=0x1234 read=0x1234
+  [PASS] T2 code=0xedcb read=0xedcb
+  [PASS] T2 code=0x4000 read=0x4000
+  [PASS] T2 code=0xbfff read=0xbfff
+
+=== T3  SDO returns to high-Z after a frame ===
+  [PASS] T3 sdo[1] back to high-Z after frame
+  [PASS] T3 busy[1] cleared
+
+=== T4  slow rate SCK = 1.5625 MHz ===
+  [PASS] T4 code=0x0000 read=0x0000
+  [PASS] T4 code=0xffff read=0xffff
+  [PASS] T4 code=0x8001 read=0x8001
+  [PASS] T4 code=0x7ffe read=0x7ffe
+
+=== T5  ramp source (RAMP_STEP=1): readback must keep increasing ===
+  ramp frame0 = 11251
+  ramp frame1 = 11648   (step 397)
+  ramp frame2 = 12045   (step 397)
+  ramp frame3 = 12442   (step 397)
+  ramp frame4 = 12839   (step 397)
+  ramp frame5 = 13236   (step 397)
+  ramp frame6 = 13633   (step 397)
+  ramp frame7 = 14030   (step 397)
+  ramp frame8 = 14427   (step 397)
+  ramp frame9 = 14824   (step 397)
+  ramp frame10 = 15221   (step 397)
+  ramp frame11 = 15618   (step 397)
+  [PASS] T5 ramp readback strictly increases every frame
+  [PASS] T5 frame-to-frame step is constant (steady cadence)
+
+=== T6  SINE source: data_out is a continuously cycling sine ===
+    0  18626 |             *
+    1  11555 |        *
+    2   7824 |     *
+    3   4060 |  *
+    4   2913 |  *
+    5   3345 |  *
+    6   5052 |   *
+    7   9578 |       *
+    8  13736 |          *
+    9  21288 |               *
+   10  29827 |                     *
+   11  35708 |                          *
+   12  44247 |                                *
+   13  49434 |                                    *
+   14  55957 |                                        *
+   15  59224 |                                           *
+   16  62190 |                                             *
+   17  62767 |                                             *
+   18  61475 |                                             *
+   19  59224 |                                           *
+   20  53980 |                                       *
+   21  46909 |                                  *
+   22  41476 |                              *
+   23  32768 |                        *
+   24  26915 |                   *
+   25  18626 |             *
+   26  13736 |          *
+   27   7824 |     *
+   28   5052 |   *
+   29   2913 |  *
+   30   2913 |  *
+   31   5052 |   *
+   32   7824 |     *
+   33  13736 |          *
+   34  21288 |               *
+   35  26915 |                   *
+   36  35708 |                          *
+   37  41476 |                              *
+   38  49434 |                                    *
+   39  53980 |                                       *
+   40  59224 |                                           *
+   41  61475 |                                             *
+   42  62767 |                                             *
+   43  62190 |                                             *
+   44  59224 |                                           *
+   45  55957 |                                        *
+   46  49434 |                                    *
+   47  41476 |                              *
+   48  35708 |                          *
+   49  26915 |                   *
+   50  21288 |               *
+   51  13736 |          *
+   52   9578 |       *
+   53   5052 |   *
+   54   3345 |  *
+   55   2913 |  *
+
+  采样 : 每帧 3970 ns  -> 采样率 251.9 kHz
+  正弦 : 周期 99.2 us, 频率 10075.6 Hz (理论 10000.0)
+         最小 2768 / 最大 62767 / 均值 32482
+  [PASS] T6 sine spans near full scale
+  [PASS] T6 sine sits at mid-scale 32768
+  [PASS] T6 sine cycles repeatedly
+  [PASS] T6 sine frequency ~10 kHz
+
+=========================================
+  ALL TESTS PASSED
+=========================================
+$finish called at time : 540105 ns : File "D:/class/class_uartloop/sim_code/tb_spi_ad7685.sv" Line 260
+run all
+run: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1143.402 ; gain = 0.219
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Sun Nov 22 11:59:50 2026...

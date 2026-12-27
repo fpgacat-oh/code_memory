@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../fifo_top.gen/sources_1/ip/fifo_8x16_1024/sim/fifo_8x16_1024.v" \
+
+sv xil_defaultlib  \
+"../../../../../rtl/fifo_test.sv" \
+"../../../../../sim_code/sim_fifo.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

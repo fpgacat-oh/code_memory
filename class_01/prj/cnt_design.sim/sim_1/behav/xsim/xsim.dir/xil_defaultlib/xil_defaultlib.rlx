@@ -1,0 +1,14 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+D:/class/class_01/prj/cnt_design.sim/sim_1/behav/xsim/glbl.v,1605673889,verilog,,,,glbl,,uvm,,,,,,
+D:/class/class_01/rtl/cnt_design.sv,1793884449,systemVerilog,,D:/class/class_01/sim_code/cnt_tb.sv,,cnt_design,,uvm,../../../../cnt_design.gen/sources_1/ip/clk_wiz_0,,,,,
+D:/class/class_01/rtl/cnt_fina.sv,1793894268,systemVerilog,,D:/class/class_01/sim_code/cnt_tb.sv,,cnt_fina,,uvm,../../../../cnt_design.gen/sources_1/ip/clk_wiz_0,,,,,
+D:/class/class_01/rtl/state_design.sv,1793973526,systemVerilog,,D:/class/class_01/sim_code/tb_state.sv,,state_design,,uvm,../../../../cnt_design.gen/sources_1/ip/clk_wiz_0,,,,,
+D:/class/class_01/sim_code/cnt_tb.sv,1793890148,systemVerilog,,,,cnt_tb,,uvm,../../../../cnt_design.gen/sources_1/ip/clk_wiz_0,,,,,
+D:/class/class_01/sim_code/tb_state.sv,1793970781,systemVerilog,,,,state_design_tb,,uvm,../../../../cnt_design.gen/sources_1/ip/clk_wiz_0,,,,,
+D:/class/class_uartloop/sim_code/ad7685_chip.sv,1795319578,systemVerilog,,D:/class/class_uartloop/sim_code/spi_ad7685_top.sv,,ad7685_chip,,uvm,../../../../cnt_design.gen/sources_1/ip/clk_wiz_0,,,,,
+D:/class/class_uartloop/sim_code/spi_ad7685_top.sv,1795319835,systemVerilog,,D:/class/class_uartloop/sim_code/spi_master_ad7685.sv,,spi_ad7685_top,,uvm,../../../../cnt_design.gen/sources_1/ip/clk_wiz_0,,,,,
+D:/class/class_uartloop/sim_code/spi_master_ad7685.sv,1795319626,systemVerilog,,D:/class/class_uartloop/sim_code/tb_spi_ad7685.sv,,spi_master_ad7685,,uvm,../../../../cnt_design.gen/sources_1/ip/clk_wiz_0,,,,,
+D:/class/class_uartloop/sim_code/tb_spi_ad7685.sv,1795319900,systemVerilog,,,,tb_spi_ad7685,,uvm,../../../../cnt_design.gen/sources_1/ip/clk_wiz_0,,,,,

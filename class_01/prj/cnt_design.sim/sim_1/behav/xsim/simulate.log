@@ -1,0 +1,133 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+
+=== T1  idle: SDO must be high-Z ===
+  [PASS] T1 idle sdo[1] is high-Z
+  [PASS] T1 idle busy[1] is low
+  [PASS] T1 idle cnv/sck are low
+  [PASS] T1 idle sdi (chip select) is deasserted
+
+=== T2  16 code patterns readback @ SCK 6.25 MHz ===
+
+=== T1  idle: SDO must be high-Z ===
+  [PASS] T1 idle sdo[1] is high-Z
+  [PASS] T1 idle busy[1] is low
+  [PASS] T1 idle cnv/sck are low
+  [PASS] T1 idle sdi (chip select) is deasserted
+
+=== T2  16 code patterns readback @ SCK 6.25 MHz ===
+  [PASS] T2 code=0x0000 read=0x0000
+  [PASS] T2 code=0xffff read=0xffff
+  [PASS] T2 code=0x8001 read=0x8001
+  [PASS] T2 code=0x7ffe read=0x7ffe
+  [PASS] T2 code=0xaaaa read=0xaaaa
+  [PASS] T2 code=0x5555 read=0x5555
+  [PASS] T2 code=0x3c5a read=0x3c5a
+  [PASS] T2 code=0xa55a read=0xa55a
+  [PASS] T2 code=0x0001 read=0x0001
+  [PASS] T2 code=0x8000 read=0x8000
+  [PASS] T2 code=0x00ff read=0x00ff
+  [PASS] T2 code=0xff00 read=0xff00
+  [PASS] T2 code=0x1234 read=0x1234
+  [PASS] T2 code=0xedcb read=0xedcb
+  [PASS] T2 code=0x4000 read=0x4000
+  [PASS] T2 code=0xbfff read=0xbfff
+
+=== T3  SDO returns to high-Z after a frame ===
+  [PASS] T3 sdo[1] back to high-Z after frame
+  [PASS] T3 busy[1] cleared
+
+=== T4  slow rate SCK = 1.5625 MHz ===
+  [PASS] T4 code=0x0000 read=0x0000
+  [PASS] T4 code=0xffff read=0xffff
+  [PASS] T4 code=0x8001 read=0x8001
+  [PASS] T4 code=0x7ffe read=0x7ffe
+
+=== T5  ramp source (RAMP_STEP=1): readback must keep increasing ===
+  ramp frame0 = 11251
+  ramp frame1 = 11648   (step 397)
+  ramp frame2 = 12045   (step 397)
+  ramp frame3 = 12442   (step 397)
+  ramp frame4 = 12839   (step 397)
+  ramp frame5 = 13236   (step 397)
+  ramp frame6 = 13633   (step 397)
+  ramp frame7 = 14030   (step 397)
+  ramp frame8 = 14427   (step 397)
+  ramp frame9 = 14824   (step 397)
+  ramp frame10 = 15221   (step 397)
+  ramp frame11 = 15618   (step 397)
+  [PASS] T5 ramp readback strictly increases every frame
+  [PASS] T5 frame-to-frame step is constant (steady cadence)
+
+=== T6  SINE source: data_out is a continuously cycling sine ===
+    0  18626 |             *
+    1  11555 |        *
+    2   7824 |     *
+    3   4060 |  *
+    4   2913 |  *
+    5   3345 |  *
+    6   5052 |   *
+    7   9578 |       *
+    8  13736 |          *
+    9  21288 |               *
+   10  29827 |                     *
+   11  35708 |                          *
+   12  44247 |                                *
+   13  49434 |                                    *
+   14  55957 |                                        *
+   15  59224 |                                           *
+   16  62190 |                                             *
+   17  62767 |                                             *
+   18  61475 |                                             *
+   19  59224 |                                           *
+   20  53980 |                                       *
+   21  46909 |                                  *
+   22  41476 |                              *
+   23  32768 |                        *
+   24  26915 |                   *
+   25  18626 |             *
+   26  13736 |          *
+   27   7824 |     *
+   28   5052 |   *
+   29   2913 |  *
+   30   2913 |  *
+   31   5052 |   *
+   32   7824 |     *
+   33  13736 |          *
+   34  21288 |               *
+   35  26915 |                   *
+   36  35708 |                          *
+   37  41476 |                              *
+   38  49434 |                                    *
+   39  53980 |                                       *
+   40  59224 |                                           *
+   41  61475 |                                             *
+   42  62767 |                                             *
+   43  62190 |                                             *
+   44  59224 |                                           *
+   45  55957 |                                        *
+   46  49434 |                                    *
+   47  41476 |                              *
+   48  35708 |                          *
+   49  26915 |                   *
+   50  21288 |               *
+   51  13736 |          *
+   52   9578 |       *
+   53   5052 |   *
+   54   3345 |  *
+   55   2913 |  *
+
+  采样 : 每帧 3970 ns  -> 采样率 251.9 kHz
+  正弦 : 周期 99.2 us, 频率 10075.6 Hz (理论 10000.0)
+         最小 2768 / 最大 62767 / 均值 32482
+  [PASS] T6 sine spans near full scale
+  [PASS] T6 sine sits at mid-scale 32768
+  [PASS] T6 sine cycles repeatedly
+  [PASS] T6 sine frequency ~10 kHz
+
+=========================================
+  ALL TESTS PASSED
+=========================================
+$finish called at time : 540105 ns : File "D:/class/class_uartloop/sim_code/tb_spi_ad7685.sv" Line 260
+*** TIMEOUT: simulation did not finish ***
+$finish called at time : 20 ms : File "D:/class/class_uartloop/sim_code/tb_spi_ad7685.sv" Line 267

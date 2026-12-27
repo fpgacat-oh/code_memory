@@ -1,0 +1,45 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Nov 22 11:51:30 2026
+# Process ID: 12980
+# Current directory: D:/class/class_01/prj
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent260 D:\class\class_01\prj\cnt_design.xpr
+# Log file: D:/class/class_01/prj/vivado.log
+# Journal file: D:/class/class_01/prj\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/class/class_01/prj/cnt_design.xpr
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open D:/class/class_uartloop/sim_code/ad7685_chip.sv w ]
+add_files -fileset sim_1 D:/class/class_uartloop/sim_code/ad7685_chip.sv
+update_compile_order -fileset sim_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open D:/class/class_uartloop/sim_code/spi_master_ad7685.sv w ]
+add_files -fileset sim_1 D:/class/class_uartloop/sim_code/spi_master_ad7685.sv
+update_compile_order -fileset sim_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open D:/class/class_uartloop/sim_code/spi_ad7685_top.sv w ]
+add_files -fileset sim_1 D:/class/class_uartloop/sim_code/spi_ad7685_top.sv
+update_compile_order -fileset sim_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open D:/class/class_uartloop/sim_code/tb_spi_ad7685.sv w ]
+add_files -fileset sim_1 D:/class/class_uartloop/sim_code/tb_spi_ad7685.sv
+update_compile_order -fileset sim_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_spi_ad7685 [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+source tb_spi_ad7685.tcl
+current_wave_config {Untitled 1}
+add_wave {{/tb_spi_ad7685/u_sine/u_spi/clk}} {{/tb_spi_ad7685/u_sine/u_spi/rst_n}} {{/tb_spi_ad7685/u_sine/u_spi/start}} {{/tb_spi_ad7685/u_sine/u_spi/sdo}} {{/tb_spi_ad7685/u_sine/u_spi/cnv}} {{/tb_spi_ad7685/u_sine/u_spi/sck}} {{/tb_spi_ad7685/u_sine/u_spi/sdi}} {{/tb_spi_ad7685/u_sine/u_spi/data_out}} {{/tb_spi_ad7685/u_sine/u_spi/data_valid}} {{/tb_spi_ad7685/u_sine/u_spi/busy}} {{/tb_spi_ad7685/u_sine/u_spi/state}} {{/tb_spi_ad7685/u_sine/u_spi/cnt}} {{/tb_spi_ad7685/u_sine/u_spi/bit_idx}} {{/tb_spi_ad7685/u_sine/u_spi/shreg}} {{/tb_spi_ad7685/u_sine/u_spi/CLK_HZ}} {{/tb_spi_ad7685/u_sine/u_spi/SCK_HZ}} {{/tb_spi_ad7685/u_sine/u_spi/CNV_PULSE_NS}} {{/tb_spi_ad7685/u_sine/u_spi/TCONV_NS}} {{/tb_spi_ad7685/u_sine/u_spi/TCONV_MARGIN_NS}} {{/tb_spi_ad7685/u_sine/u_spi/N_BIT}} {{/tb_spi_ad7685/u_sine/u_spi/CPUS}} {{/tb_spi_ad7685/u_sine/u_spi/HALF_RAW}} {{/tb_spi_ad7685/u_sine/u_spi/HALF_MIN}} {{/tb_spi_ad7685/u_sine/u_spi/HALF}} {{/tb_spi_ad7685/u_sine/u_spi/SAMPLE_AT}} {{/tb_spi_ad7685/u_sine/u_spi/CNV_CYC_RAW}} {{/tb_spi_ad7685/u_sine/u_spi/CNV_CYC}} {{/tb_spi_ad7685/u_sine/u_spi/CONV_TOT}} {{/tb_spi_ad7685/u_sine/u_spi/CONV_WAIT}} {{/tb_spi_ad7685/u_sine/u_spi/CS_SETUP}} {{/tb_spi_ad7685/u_sine/u_spi/CNT_MAX}} {{/tb_spi_ad7685/u_sine/u_spi/CW}} {{/tb_spi_ad7685/u_sine/u_spi/BW}} {{/tb_spi_ad7685/u_sine/u_spi/S_IDLE}} {{/tb_spi_ad7685/u_sine/u_spi/S_CNV}} {{/tb_spi_ad7685/u_sine/u_spi/S_CONV}} {{/tb_spi_ad7685/u_sine/u_spi/S_CS}} {{/tb_spi_ad7685/u_sine/u_spi/S_HI}} {{/tb_spi_ad7685/u_sine/u_spi/S_LO}} {{/tb_spi_ad7685/u_sine/u_spi/S_END}} 
+restart
+run all
+run all
+close_sim

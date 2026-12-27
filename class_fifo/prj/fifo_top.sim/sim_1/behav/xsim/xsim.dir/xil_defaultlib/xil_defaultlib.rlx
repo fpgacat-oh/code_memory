@@ -1,0 +1,9 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+D:/class/class_fifo/prj/fifo_top.gen/sources_1/ip/fifo_8x16_1024/sim/fifo_8x16_1024.v,1795615315,verilog,,,,fifo_8x16_1024,,uvm,,,,,,
+D:/class/class_fifo/prj/fifo_top.gen/sources_1/ip/fifo_8x8_1024/sim/fifo_8x8_1024.v,1795615051,verilog,,,,fifo_8x8_1024,,uvm,,,,,,
+D:/class/class_fifo/prj/fifo_top.sim/sim_1/behav/xsim/glbl.v,1605673889,verilog,,,,glbl,,uvm,,,,,,
+D:/class/class_fifo/rtl/fifo_test.sv,1795615655,systemVerilog,,D:/class/class_fifo/sim_code/sim_fifo.sv,,fifo_test,,uvm,,,,,,
+D:/class/class_fifo/sim_code/sim_fifo.sv,1795615710,systemVerilog,,,,sim_fifo,,uvm,,,,,,

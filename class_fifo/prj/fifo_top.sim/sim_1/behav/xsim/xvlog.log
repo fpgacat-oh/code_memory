@@ -1,0 +1,5 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/class/class_fifo/rtl/fifo_test.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo_test
+INFO: [VRFC 10-2458] undeclared symbol full, assumed default net type wire [D:/class/class_fifo/rtl/fifo_test.sv:65]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/class/class_fifo/sim_code/sim_fifo.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sim_fifo
