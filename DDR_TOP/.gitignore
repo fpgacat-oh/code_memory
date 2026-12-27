@@ -1,0 +1,8 @@
+# Vivado 缓存与临时文件（可由工程/脚本重建）
+*.cache/
+.Xil/
+*.jou
+*.log
+
+# 综合/实现运行日志（保留 .runs 内的产物）
+*runs/*/runme.log
